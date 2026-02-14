@@ -1,0 +1,5 @@
+email,first_name,last_name,start_date,expected_first_paycheck_amount
+john.doe@example.com,John,Doe,2026-02-15,5000
+jane.smith@example.com,Jane,Smith,2026-02-20,6500
+michael.johnson@example.com,Michael,Johnson,2026-03-01,4800
+emily.davis@example.com,Emily,Davis,2026-02-28,5500
